@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/adarvefel/android_api_frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/adarvefel/android_api_backend.git
